@@ -8,7 +8,7 @@ import type {
 import { LinkPreset } from "./types/config";
 
 export const siteConfig: SiteConfig = {
-	title: "MoScenixの小破站",
+	title: "flyricの小破站",
 	subtitle: "",
 	lang: "zh_CN", // 站点语言代码，例如：'en'、'zh_CN'、'ja' 等
 	themeColor: {
@@ -48,7 +48,7 @@ export const navBarConfig: NavBarConfig = {
 		LinkPreset.About,
 		{
 			name: "GitHub",
-			url: "https://github.com/MoScenix/MoScenix.github.io",
+			url: "https://github.com/flyric/flyric.github.io",
 			// 内部链接不需要包含 base path，会自动添加
 			external: true, // 显示外部链接图标，并在新标签页中打开
 		},
@@ -58,23 +58,23 @@ export const navBarConfig: NavBarConfig = {
 export const profileConfig: ProfileConfig = {
 	avatar: "assets/images/demo-avatar.jpg",
 	// 图片路径：相对于 /src 目录；如果以 '/' 开头，则相对于 /public 目录
-	name: "MoScenix",
-	bio: "Life is code , I will debug it",
+	name: "flyric",
+	bio: "",
 	links: [
 		{
 			name: "bilibili",
 			icon: "simple-icons:bilibili",
-			url: "https://space.bilibili.com/1713026205",
+			url: "https://space.bilibili.com/1372646703",
 		},
 		{
 			name: "QQ",
 			icon: "simple-icons:tencentqq",
-			url: "https://qm.qq.com/q/3kkY2IizVm",
+			url: "https://wpa.qq.com/msgrd?v=3&uin=2718809108&site=qq&menu=yes",
 		},
 		{
 			name: "GitHub",
 			icon: "fa6-brands:github",
-			url: "https://github.com/MoScenix",
+			url: "https://github.com/flyric",
 		},
 	],
 };
