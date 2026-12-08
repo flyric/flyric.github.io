@@ -1,23 +1,35 @@
-# About
+# flyricの小破站
 
-这里是 **MoScenix 的个人技术站点**。
+这里是 **flyric** 的个人小站源码仓库，线上地址：[flyric.github.io](https://flyric.github.io)。
 
-本站主要用于记录 **ACM 算法训练**、**前端与后端开发** 相关的学习笔记、题解总结以及一些实践过程中的思考。  
-内容偏技术向，更新节奏不固定，但会尽量保证记录的完整性和可复用性。
+用来记录学习、思考与折腾的日常，内容慢慢积累，更新节奏不固定。
 
-本站基于 **Astro** 构建，主题使用 **Fuwari**，以简洁、快速和良好的阅读体验为目标。
+## 找到我
 
----
+- 博客：[flyric.github.io](https://flyric.github.io)
+- GitHub：[github.com/flyric](https://github.com/flyric)
+- B站：[space.bilibili.com/1372646703](https://space.bilibili.com/1372646703)
 
-## 关于我
+## 技术栈
 
-我是 **MoScenix**，主要方向为：
+本站基于 [Astro](https://astro.build) 构建，主题使用 [Fuwari](https://github.com/saicaca/fuwari)，以简洁、快速和良好的阅读体验为目标。
 
->-  **ACM / ICPC / 算法与数据结构**
->-  **前端开发**（Web 技术栈）
->-  **后端开发**（服务端 / 系统相关）
+## 本地开发
 
-平时以算法训练为主，辅以前后端工程实践。  
-喜欢把解决问题的过程和思路整理成文字，既是复盘，也方便之后查阅。
+```bash
+pnpm install     # 安装依赖
+pnpm dev         # 本地预览
+pnpm build       # 构建产物
+```
 
----
+推送到 `main` 分支后，GitHub Actions 会自动构建并部署到 GitHub Pages。
+
+## 内容在哪里改
+
+- 站点标题、头像、横幅、社交链接：`src/config.ts`
+- 文章：`src/content/posts/`（Markdown，frontmatter 含 title / published / tags / category）
+- 关于页：`src/content/spec/about.md`
+
+## 许可
+
+主题 Fuwari 以 MIT 许可发布（见 `LICENSE`，版权归原作者 saicaca 所有）；本站原创内容归 flyric 所有。
